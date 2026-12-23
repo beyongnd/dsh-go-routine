@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Routine",
+    "description": "Light reminders and a schedule dashboard for DSH / DSH Go: local reminders that fire without a model call (status strip + native panel), a /remind command and routine_reminder tool, optional ntfy / Bark / webhook delivery, plus the built-in scheduled task list and one-tap templates."
+  }
+}

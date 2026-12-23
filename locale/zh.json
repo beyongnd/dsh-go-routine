@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "定时提醒",
+    "description": "DSH / DSH Go 的轻提醒与定时任务看板：到点不调用模型的本地提醒（状态条 + 原生面板），/remind 命令与 routine_reminder 工具，可选 ntfy / Bark / webhook 推送到手机通知栏，并列出内置自动化任务与一键模板。"
+  }
+}

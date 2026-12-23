@@ -1,0 +1,9 @@
+# dsh-go-routine bundle layer: inserts the reminder row.
+# Override options under this row in your profile's cordis.patch.yml, e.g.
+#   - id: dsh-go-routine
+#     config:
+#       pushProvider: ntfy
+#       pushUrl: https://ntfy.sh/your-private-topic
+- insert:
+    - id: dsh-go-routine
+      name: dsh-go-routine

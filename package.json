@@ -1,0 +1,99 @@
+{
+  "name": "dsh-go-routine",
+  "version": "0.1.0",
+  "description": "Light reminders and a built-in schedule dashboard for DeepSeek Harness / DSH Go: native status strip and panel, /remind command, routine_reminder tool, optional ntfy / Bark / webhook delivery to the phone notification bar.",
+  "icon": "./icon.svg",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "lib",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "scan": "node scripts/scan.mjs",
+    "check": "node scripts/scan.mjs && node --test \"test/*.test.js\""
+  },
+  "keywords": [
+    "dsh-plugin",
+    "dsh-bundle",
+    "dsh-go",
+    "deepseek-harness",
+    "dsh",
+    "cordis",
+    "reminder",
+    "alarm",
+    "schedule",
+    "notification",
+    "ntfy",
+    "bark"
+  ],
+  "author": "beyongnd",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.19",
+    "dsh": ">=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "~4.2.1",
+    "@deepseek-ai/schemastery": ">=3.18.0"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/cordis": {
+      "optional": true
+    },
+    "@deepseek-ai/schemastery": {
+      "optional": true
+    }
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "定时提醒",
+      "en": "Routine"
+    },
+    "icon": "alarm",
+    "contributes": {
+      "composer.strip": [
+        {
+          "id": "next",
+          "icon": "alarm",
+          "panel": "agenda"
+        }
+      ],
+      "panels": [
+        {
+          "id": "agenda",
+          "title": {
+            "zh": "定时与提醒",
+            "en": "Routine"
+          },
+          "icon": "alarm",
+          "placement": [
+            "chat.panel",
+            "features",
+            "plugin"
+          ],
+          "presentation": "sheet"
+        }
+      ]
+    }
+  }
+}
