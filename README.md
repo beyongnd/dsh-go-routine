@@ -48,12 +48,14 @@ DSH Go 2.3.x 已经自带「自动化任务」（到点向某个会话发一条�
 ## 安装
 
 ```bash
-# 从本仓库目录（绝对路径）
-dsh plugin --profile web add C:\path\to\dsh-go-routine
+# 从 GitHub 仓库直接安装
+dsh plugin --profile web add github:beyongnd/dsh-go-routine
 
-# 发布到 npm / GitHub 之后
-dsh plugin --profile web add dsh-go-routine
-dsh plugin --profile web add github:<owner>/dsh-go-routine
+# 或用 Release 安装包
+dsh plugin --profile web add https://github.com/beyongnd/dsh-go-routine/releases/download/v0.1.0/dsh-go-routine-0.1.0.tgz
+
+# 从本地目录（绝对路径）
+dsh plugin --profile web add C:\path\to\dsh-go-routine
 ```
 
 安装位置：

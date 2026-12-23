@@ -41,6 +41,14 @@
   ],
   "author": "beyongnd",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/beyongnd/dsh-go-routine.git"
+  },
+  "homepage": "https://github.com/beyongnd/dsh-go-routine#readme",
+  "bugs": {
+    "url": "https://github.com/beyongnd/dsh-go-routine/issues"
+  },
   "engines": {
     "node": ">=22.19",
     "dsh": ">=0.3.0-alpha.1 <0.4.0-0"
